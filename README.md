@@ -6,8 +6,7 @@ Sistem informasi berbasis web yang dirancang untuk melacak dan memvalidasi data 
 
 ## 🌐 Link Deployment
 Kamu bisa mengakses hasil publikasi proyek ini pada link di bawah ini:
-> **[KLIK DI SINI UNTUK AKSES WEB]([https://alumni-umm.your-deployment-link.com](http://testingaja.free.nf/))** 
-
+> http://testingaja.free.nf/
 ---
 
 ## 🧪 Dokumentasi Pengujian (Testing)
